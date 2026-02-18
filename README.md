@@ -27,7 +27,7 @@ pip install jupyter
 from google.colab import drive
 drive.mount("/content/drive")
 
-NOTEBOOK_PATH = "/content/drive/MyDrive/Deep Learning/20251_PEC2_Enunciado_es.ipynb"
+NOTEBOOK_PATH = "/content/drive/MyDrive/html_creator.ipynb"
 ```
 Then run:
 ```bash
